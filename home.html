@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motorcycle Home</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: black;
+}
+
+nav h1 {
+    color: #ff3c00;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav ul li:hover {
+    color: #ff3c00;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: url('images/xmax.webp') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    padding: 12px 30px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: white;
+    color: #ff3c00;
+}
+
+/* Featured Bikes */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.bikes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.bike-card {
+    background: #222;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.bike-card:hover {
+    transform: translateY(-10px);
+    background: #333;
+}
+
+.bike-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.bike-card h3 {
+    margin: 15px 0 5px;
+}
+
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>SEAN'S MOTORCYCLE</h1>
+    <ul>
+         <a href="home.html">HOME</a>
+         <a href="index.html">MODELS</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Unleash The Power</h2>
+        <p>Experience speed, style, and performance like never before.</p>
+        <a href="index.html"><button>Explore Motorcycle</button></a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Featured Motorcycles</h2>
+    <div class="bikes">
+        <div class="bike-card">
+            <img src="images/aerox1.jpg" alt="Bike 1">
+            <h3>AEROX V1</h3>
+            <p>High performance urban machine.</p>
+        </div>
+
+        <div class="bike-card">
+            <img src="images/aerox2.png" alt="Bike 2">
+            <h3>AEROX V2</h3>
+            <p>Built for adventure and endurance.</p>
+        </div>
+
+        <div class="bike-card">
+            <img src="images/giorno.webp" alt="Bike 3">
+            <h3>GIORNO</h3>
+            <p>Comfort meets performance.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 RideX Motorcycles
+</footer>
+
+</body>
+</html>
